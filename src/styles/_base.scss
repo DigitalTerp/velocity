@@ -1,0 +1,52 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:        #{$bg};
+  --bg2:       #{$bg2};
+  --bg3:       #{$bg3};
+  --border:    #{$border};
+  --border2:   #{$border2};
+  --text:      #{$text};
+  --muted:     #{$muted};
+  --accent:    #{$accent};
+  --accent2:   #{$accent2};
+  --green:     #{$green};
+  --red:       #{$red};
+  --amber:     #{$amber};
+  --teal:      #{$teal};
+  --font:      #{$font};
+  --mono:      #{$mono};
+  --radius:    #{$radius};
+  --sidebar:   #{$sidebar};
+  --header:    #{$header};
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+button { font-family: var(--font); cursor: pointer; }
+input, select, textarea { font-family: var(--font); }
+
+// Scrollbar
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+  &:hover { background: rgba(255,255,255,0.2); }
+}

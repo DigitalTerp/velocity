@@ -1,0 +1,16 @@
+@import 'variables';
+@import 'mixins';
+@import 'base';
+@import 'login';
+@import 'layout';
+@import 'components';
+
+.toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 200;
+}
