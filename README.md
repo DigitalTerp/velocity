@@ -2,7 +2,7 @@
 
 A SaaS analytics dashboard I built to practice working with Next.js, TypeScript, and SCSS together in a real project structure. The idea was to go beyond tutorial stuff and build something that actually looks and feels like a product.
 
-![Login Screen](public\login.png)
+![Login Screen](public/login.png)
 
 ---
 
@@ -18,25 +18,25 @@ A login screen that transitions into a dashboard with six pages:
 
 **Overview** — the landing page of the dashboard. KPI cards, a revenue line chart, plan distribution donut, traffic source table, and a live activity feed.
 
-![Overview](public\overview.png)
+![Overview](/public/overview.png)
 
 **Analytics** — weekly signups vs churn, a conversion funnel, device breakdown, and top countries.
 
-![Analytics](public\analytics.png)
+![Analytics](/public/analytics.png)
 
 **Customers** — a searchable and filterable account table. There's also a scatter chart showing lifetime value against how long someone has been a customer.
 
-![Customers](public\customers.png)
+![Customers](/public/customers.png)
 
 **Revenue** — ARR, ARPU, LTV, and CAC metrics with a stacked area chart breaking down revenue by plan tier.
 
-![Revenue](public\revenue.png)
+![Revenue](/public/revenue.png)
 
 **Reports** — saved and scheduled report management with downloadable exports.
 
 **Settings** — profile, billing info, and notification preferences.
 
-![Mobile](screenshots/mobile.png)
+![Mobile](/public/mobile.png)
 
 ---
 

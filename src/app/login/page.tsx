@@ -29,7 +29,7 @@ export default function LoginPage() {
           <div className="login-logo-icon">
             <svg viewBox="0 0 24 24"><path d="M13 3L4 14h8l-1 7 9-11h-8z"/></svg>
           </div>
-          <span className="login-logo-name">Velo</span>
+          <span className="login-logo-name">Velocity</span>
         </div>
 
         <h2 className="login-heading">Welcome back</h2>
